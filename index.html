@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>云盘信息展示</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- 顶部提示栏 -->
+    <div class="top-banner">
+        <p>失效或过期请选择其他网盘</p>
+    </div>
+
+    <!-- 主要内容区域 -->
+    <main class="container">
+        <!-- 云盘卡片展示区 -->
+        <section class="cloud-drives-section">
+            <div class="drives-container" id="drivesContainer">
+                <!-- 云盘卡片将通过JavaScript动态生成 -->
+            </div>
+        </section>
+
+        <!-- 底部反馈区 -->
+        <section class="feedback-section">
+            <h2>意见反馈</h2>
+            <div class="feedback-form">
+                <textarea id="feedbackInput" placeholder="请输入您的反馈意见..."></textarea>
+                <button id="submitFeedback">提交反馈</button>
+                <div id="feedbackMessage" class="feedback-message"></div>
+            </div>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
